@@ -20,7 +20,7 @@ dependencies = [
     "pandas>=3.1.0",
     "numpy>=2.5.4",
     "scipy>=1.14",
-    "pyarrow>=26.0.0",
+    "pyarrow>=26.0.1",
     "edgartools>=5.62.1",
     # Imported unconditionally by the baseline arm, which ships; a base install
     # without it cannot run `arbiter report`.
